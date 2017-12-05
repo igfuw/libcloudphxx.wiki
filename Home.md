@@ -1,8 +1,6 @@
 **SYNOPSIS**
 
-C++ library of algorithms for representing cloud microphysics in numerical models. A 1.0 version was released in June 2015 and the library is still in active development.
-
-Currently, the library covers three warm-rain schemes: the single- and double-moment bulk schemes, and the particle-based scheme with Monte-Carlo coalescence and aqueous phase chemistry.
+C++ library of algorithms for representing cloud microphysics in numerical models. Currently, the library covers three warm-rain schemes: the single- and double-moment bulk schemes, and the particle-based scheme with Monte-Carlo coalescence and aqueous phase chemistry.
 
 **EXAMPLE SIMULATION**
 
@@ -18,7 +16,7 @@ Copyright: University of Warsaw.
 
 **DEPENDENCIES**
 
-The library is built upon Thrust and Boost (notably Boost.units). It requires a C++11 compiler and will benefit from availability of CUDA (OpenMP is used if CUDA is not available).
+The library is built upon Thrust and Boost. It requires a C++11 compiler and will benefit from availability of CUDA (OpenMP can be used if CUDA is not available).
 
 **DOCUMENTATION**
 
