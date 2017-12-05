@@ -5,7 +5,8 @@ C++ library of algorithms for representing cloud microphysics in numerical model
 Currently, the library covers three warm-rain schemes: the single- and double-moment bulk schemes, and the particle-based scheme with Monte-Carlo coalescence and aqueous phase chemistry.
 
 **EXAMPLE SIMULATION**
-![](https://www.igf.fuw.edu.pl/m/documents/83/dd/83ddcf44-f0b8-46ae-bfbe-2f6bc5213c07/ef.gif)
+
+[](https://www.igf.fuw.edu.pl/m/documents/83/dd/83ddcf44-f0b8-46ae-bfbe-2f6bc5213c07/ef.gif)
 
 A 2D prescribed-flow simulation of a drizzling stratocumuls cloud using the particle-based Monte-Carlo scheme from libcloudph++. Particle collisions enabled after a two-hour spin-up period, total time 2.5 hours.
 
